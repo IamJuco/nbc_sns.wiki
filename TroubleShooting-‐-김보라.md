@@ -11,6 +11,7 @@
 해결1 : 확대 이미지뷰를 코드 맨 아래에 삽입<p>
 <p>
 해결2 : 확대 이미지뷰에 android:translationZ="1dp" 삽입해서 뷰의 Z축에 값을 줘 맨 위에 보여줌<p>
+
 ```
 <ImageView
     android:id="@+id/ivEnlargementThumbnail"
