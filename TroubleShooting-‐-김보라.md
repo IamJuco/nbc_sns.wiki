@@ -12,7 +12,8 @@
 <p>
 해결2 : 확대 이미지뷰에 android:translationZ="1dp" 삽입해서 뷰의 Z축에 값을 줘 맨 위에 보여줌<p>
 
-`<ImageView
+```
+<ImageView
     android:id="@+id/ivEnlargementThumbnail"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -24,4 +25,5 @@
     app:layout_constraintBottom_toBottomOf="parent"
     app:layout_constraintEnd_toEndOf="parent"
     app:layout_constraintTop_toTopOf="parent"
-    android:src="@drawable/new_jeans_thumbnail" /`>
+    android:src="@drawable/new_jeans_thumbnail" />
+```
