@@ -2,7 +2,7 @@
 
 그러나 사용자 프로필을 클릭하면 사용자 이미지가 확대하는 곳에서 문제가 발생하였습니다.
 제가 원하던것은 프로필과 게시글의 이미지를 클릭하면 화면위에 이미지가 나타나야 하지만 RecyclerView Item 안에서만 이미지가 확대 되는것이였습니다.
-![Readme2](https://github.com/juseonghyun/nbc_sns/assets/43128821/77924d42-9a32-4b53-b6a6-7d90df4329ee)
+![Readme2](https://github.com/juseonghyun/nbc_sns/assets/43128821/51bea301-091b-41b7-8e3f-6c51947678c9)
 ( 빨간색 박스 부분을 클릭 했을때 확대가 되야함 )
 
 
