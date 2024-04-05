@@ -18,7 +18,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:scaleType="centerInside"
-    android:translationZ="1dp"
+    **android:translationZ="1dp"**
     android:visibility="gone"
     android:background="@color/transparentBlack"
     app:layout_constraintStart_toStartOf="parent"
