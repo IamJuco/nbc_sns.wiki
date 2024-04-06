@@ -7,7 +7,6 @@
 class LogInActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityLogInBinding
-    private var isEnglish = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -16,6 +15,7 @@ class LogInActivity : AppCompatActivity() {
 
         binding.btnEng.setOnClickListener {
 
+            var isEnglish = false
             isEnglish = !isEnglish
 
             val toastMessage = if (isEnglish) "Switched to English" else "한국어로 변경되었습니다"
@@ -28,7 +28,7 @@ class LogInActivity : AppCompatActivity() {
 class LogInActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityLogInBinding
-    **private var isEnglish = false**
+    private var isEnglish = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -37,7 +37,7 @@ class LogInActivity : AppCompatActivity() {
 
         binding.btnEng.setOnClickListener {
 
-            **isEnglish = !isEnglish**
+            isEnglish = !isEnglish
 
             val toastMessage = if (isEnglish) "Switched to English" else "한국어로 변경되었습니다"
             Toast.makeText(this, toastMessage, Toast.LENGTH_SHORT).show()
