@@ -4,8 +4,8 @@
 
 2) false 선언을 함으로써 초기 세팅을 영어가 아닌 것으로 하게 하는 것인데 처음에 람다 블록 내부에 선언함. 그래서 isEnglish는 항상 true가 되는 문제가 있었음.
 
-class LogInActivity : AppCompatActivity() {
 
+class LogInActivity : AppCompatActivity() {
     private lateinit var binding: ActivityLogInBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -25,8 +25,8 @@ class LogInActivity : AppCompatActivity() {
 
 4) 변수 선언에 대하여 더 공부할 필요를 느꼈고 다음과 같이 작성함으로써 문제 해결함.
 
-class LogInActivity : AppCompatActivity() {
 
+class LogInActivity : AppCompatActivity() {
     private lateinit var binding: ActivityLogInBinding
     private var isEnglish = false
 
