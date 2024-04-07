@@ -57,3 +57,5 @@ class LogInActivity : AppCompatActivity() {
     val putEmail = if (isEnglish) R.string.put_email
 
     val putPassword = if (isEnglish) R.string.put_password
+
+![image](https://github.com/juseonghyun/nbc_sns/assets/134063143/b4339a76-5698-4022-893a-07d1e516ce4d)
