@@ -41,3 +41,17 @@ class LogInActivity : AppCompatActivity() {
 
             val toastMessage = if (isEnglish) "Switched to English" else "한국어로 변경되었습니다"
             Toast.makeText(this, toastMessage, Toast.LENGTH_SHORT).show()
+
+
+
+< string 파일 관리 >
+
+1) 한국어->영어 string.xml과 영어->한국어 string.xml을 각각 만들고 다음과 같이 불러옴.
+
+val putEmail = if (isEnglish) R.string.put_email else R.string.put_email1
+val putPassword = if (isEnglish) R.string.put_password else R.string.put_password1
+
+2) Translations editor를 사용하면서 하나의 key에 default value와 변환할 언어 value를 입력함으로써 더 효율적으로 관리할 수 있었음. 
+
+val putEmail = if (isEnglish) R.string.put_email
+val putPassword = if (isEnglish) R.string.put_password
