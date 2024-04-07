@@ -58,4 +58,4 @@ class LogInActivity : AppCompatActivity() {
 
     val putPassword = if (isEnglish) R.string.put_password
 
-
+![image](https://github.com/juseonghyun/nbc_sns/assets/134063143/231c01a5-1cd0-4a46-a808-cf005d0304f9)
